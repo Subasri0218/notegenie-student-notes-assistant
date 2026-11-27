@@ -1,0 +1,7 @@
+Artificial Intelligence is a field of computer science that focuses on building systems that can perform tasks that normally require human intelligence. These tasks include learning, reasoning, problem solving, and understanding language.
+
+Machine learning is a branch of artificial intelligence. It allows computers to learn patterns from data and improve their performance without being explicitly programmed for every situation. A machine learning model is trained using examples.
+
+Natural Language Processing is a field that helps computers work with human language. It is used in chatbots, translation tools, speech recognition, and text summarization. A chatbot can use language processing to identify important words in a user's question.
+
+A large language model is trained on large amounts of text. It can generate answers, summarize information, and help users write content. An application can connect to a language model through an API. The API allows the application and the model service to communicate.
