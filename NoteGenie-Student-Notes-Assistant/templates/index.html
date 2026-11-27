@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoteGenie - AI Study Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>✦ NoteGenie</h2>
+
+            <button class="new-chat" onclick="clearChat()">
+                + New Chat
+            </button>
+
+            <div class="sidebar-info">
+                <p>YOUR STUDY COMPANION</p>
+                <span>Learn smarter. Revise faster.</span>
+            </div>
+
+            <div class="sidebar-footer">
+                <span>Student Notes Assistant</span>
+                <small>Version 2.0</small>
+            </div>
+        </aside>
+
+
+        <!-- Main Chat Area -->
+        <main class="main-content">
+
+            <header class="top-bar">
+                <h3>Study Assistant</h3>
+                <span class="status">● Online</span>
+            </header>
+
+
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome-screen" id="welcomeScreen">
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>Welcome to NoteGenie</h1>
+
+                    <p>
+                        Your personal study assistant.
+                        Add your notes and let's start learning!
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- Quick Action Buttons -->
+            <div class="quick-actions">
+                <button onclick="performAction('summary')">
+                    ✨ Summarize
+                </button>
+
+                <button onclick="performAction('points')">
+                    📌 Important Points
+                </button>
+
+                <button onclick="performAction('quiz')">
+                    📝 Generate Quiz
+                </button>
+
+                <button onclick="performAction('view')">
+                    📖 View Notes
+                </button>
+            </div>
+
+
+            <!-- Input Area -->
+            <section class="input-section">
+
+                <textarea
+                    id="notesInput"
+                    placeholder="Paste your study notes here..."
+                    rows="3"
+                ></textarea>
+
+                <div class="input-bottom">
+
+                    <button class="add-button" onclick="addNotes()">
+                        + Add Notes
+                    </button>
+
+                    <div class="question-input">
+                        <input
+                            type="text"
+                            id="questionInput"
+                            placeholder="Ask a question about your notes..."
+                        >
+
+                        <button onclick="askQuestion()">
+                            Send ↑
+                        </button>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                NoteGenie • Your Student Learning Companion
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
